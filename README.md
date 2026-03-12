@@ -1,7 +1,7 @@
-# Hi, I'm Saurav 👋
+# Hi, I'm Saurav 
 
 CSE (AI & ML) student at PES University  
-Interested in Data Structures, Networking, and building practical software systems.
+Interested in Data Structures, Networking, AI/ML and building practical software systems.
 
 ---
 
