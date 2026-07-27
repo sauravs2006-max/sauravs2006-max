@@ -3,8 +3,10 @@ CSE (AI & ML) student at PES University
 Interested in AI/ML, backend systems, and building practical software.
 ---
 ## Technical Skills
-- Programming: Python, C, Java, SQL
-- Libraries/Frameworks: NumPy, Pandas, XGBoost, FastAPI, Next.js
+- Programming Languages: Python, C, Java, SQL
+- ML & Data: XGBoost, NumPy, Pandas, Scikit-learn
+- Backend & Infra: FastAPI, Docker, Docker Compose, Next.js, Tailwind CSS
+- Observability & Testing: Prometheus, Grafana, Locust
 - Core CS: Data Structures, Networking
 ---
 ## Selected Projects
